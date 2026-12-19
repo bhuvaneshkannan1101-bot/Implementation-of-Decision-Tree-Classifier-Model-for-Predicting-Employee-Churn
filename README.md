@@ -6,13 +6,13 @@ To write a program to implement the Decision Tree Classifier Model for Predictin
 ## Equipments Required:
 1. Hardware – PCs
 2. Anaconda – Python 3.7 Installation / Jupyter notebook
-
+a
 ## Program:
 ```
 /*
 import pandas as pd
 from sklearn.model_selection import train_test_split
-from sklearn.tree import DecisionTreeClassifier
+from sklearn.tree import DecisionTreeClaaassifier
 from sklearn.metrics import confusion_matrix, accuracy_score, classification_report
 from sklearn import tree
 import matplotlib.pyplot as plt
